@@ -47,7 +47,7 @@ function crearFila(p) {
   });
 
   const fila = document.createElement("tr");
-  fila.append(...[p.fecha, p.empresa, p.cargo, p.portal, selector, boton].map(celda));
+  fila.append(...[p.fecha, p.empresa, p.cargo, p.portal,p.notas, selector, boton].map(celda));
   return fila;
 }
 
